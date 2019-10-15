@@ -32,9 +32,9 @@ what are we linking? github? wiki pages? shortlinks (oh no)?
  - do you really PR? or your contribute to google docs?
  - anything you want, but mendatory PDF version (can be latex, html, etc.)
  - require .url to google docs
-- [ ] research about what projects are good for one topic
-- [ ] put owasp logo brand on cheetsheats
+- [x] put owasp logo brand on cheetsheats
 - [x] update definition of the repo with the fact it's for printed content first
+- [ ] research about what projects are good for one topic
 
 
 
