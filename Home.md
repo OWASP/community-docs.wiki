@@ -28,13 +28,13 @@ what are we linking? github? wiki pages? shortlinks (oh no)?
 
 
 ### TODO @jmarcil
-- [ ] clarify how to contribute in the readme
+- [x] clarify how to contribute in the readme
  - do you really PR? or your contribute to google docs?
  - anything you want, but mendatory PDF version (can be latex, html, etc.)
  - require .url to google docs
 - [ ] research about what projects are good for one topic
 - [ ] put owasp logo brand on cheetsheats
-- [ ] update definition of the repo with the fact it's for printed content first
+- [x] update definition of the repo with the fact it's for printed content first
 
 
 
